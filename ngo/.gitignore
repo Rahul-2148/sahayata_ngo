@@ -1,0 +1,68 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Testing
+/coverage
+
+# Production
+/.next/
+/out/
+/build/
+/dist/
+
+# Misc
+.DS_Store
+*.pem
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.production.local
+.env.development.local
+.env.test.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.code-workspace
+
+# OS
+Thumbs.db
+
+# Temporary files
+.tmp/
+*.tmp
+
+# Build artifacts
+dist/
+build/
+
+# Database
+*.db
+*.sqlite
+
+# Cache
+.cache/
+.eslintcache
+
+# Vercel
+.vercel/
+
+# Package lock files (optional - adjust based on your preference)
+# package-lock.json
+# yarn.lock
+
+# API routes logs
+api-logs/
+
+# Payment gateway test files
+payment-tests/

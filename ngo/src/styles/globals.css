@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    /* Light mode colors */
+    --background: hsl(0 0% 100%);
+    --foreground: hsl(0 0% 8%);
+    --card: hsl(0 0% 100%);
+    --card-foreground: hsl(0 0% 8%);
+    --muted: hsl(0 0% 96%);
+    --muted-foreground: hsl(0 0% 36%);
+    --border: hsl(0 0% 90%);
+    --primary: hsl(34 88% 50%);
+    --primary-foreground: hsl(0 0% 100%);
+    --accent: hsl(34 88% 50%);
+    --accent-foreground: hsl(0 0% 100%);
+    --secondary: hsl(0 0% 96%);
+    --secondary-foreground: hsl(0 0% 8%);
+    --destructive: hsl(0 84% 60%);
+    --destructive-foreground: hsl(0 0% 100%);
+    --input: hsl(0 0% 90%);
+    --ring: hsl(34 88% 50%);
+    --radius: 1rem;
+  }
+
+  .dark {
+    /* Dark mode colors */
+    --background: hsl(22 18% 9%);
+    --foreground: hsl(36 30% 97%);
+    --card: hsl(24 16% 12%);
+    --card-foreground: hsl(36 30% 97%);
+    --muted: hsl(24 12% 20%);
+    --muted-foreground: hsl(36 14% 72%);
+    --border: hsl(24 12% 18%);
+    --primary: hsl(34 88% 58%);
+    --primary-foreground: hsl(0 0% 100%);
+    --accent: hsl(34 88% 58%);
+    --accent-foreground: hsl(0 0% 100%);
+    --secondary: hsl(24 12% 16%);
+    --secondary-foreground: hsl(36 30% 97%);
+    --destructive: hsl(0 72% 52%);
+    --destructive-foreground: hsl(0 0% 100%);
+    --input: hsl(24 12% 18%);
+    --ring: hsl(34 88% 58%);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--background);
+    background-image: linear-gradient(135deg, hsl(36 40% 98%) 0%, hsl(0 0% 100%) 100%);
+    color: var(--foreground);
+  }
+
+  .dark body {
+    background-color: var(--background);
+    background-image: linear-gradient(135deg, hsl(22 18% 9%) 0%, hsl(24 16% 12%) 100%);
+    color: var(--foreground);
+  }
+
+  a {
+    transition-property: color, background-color, border-color;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 150ms;
+  }
+
+  button {
+    transition-property: all;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 150ms;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes float-gently {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes shimmer-pan {
+  0% {
+    background-position: 200% center;
+  }
+  100% {
+    background-position: -200% center;
+  }
+}
